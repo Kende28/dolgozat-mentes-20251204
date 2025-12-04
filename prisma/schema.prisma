@@ -14,3 +14,12 @@ datasource db {
   provider = "mysql"
   url      = env("DATABASE_URL")
 }
+
+model Filmek {
+  id Int @id @default(autoincrement())
+  title String
+  leiras String
+  rating Int?
+  isPublished Boolean? @default(false)
+  createdAt DateTime @default(now())
+}
